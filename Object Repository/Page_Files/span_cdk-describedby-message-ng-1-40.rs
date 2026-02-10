@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_cdk-describedby-message-ng-1-40</name>
+   <tag></tag>
+   <elementGuidId>3f9d5427-687f-4f05-abaa-dedfaefb6103</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-describedby=&quot;cdk-describedby-message-ng-1-40&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-describedby = 'cdk-describedby-message-ng-1-40']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\35 336&quot;] >> internal:text=&quot;3mb-jpg-exampl.jpg&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>2ebf7398-a6c2-4f80-b2c8-095d7353f2eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mat-mdc-tooltip-trigger clickable</value>
+      <webElementGuid>3c578688-194b-4c37-a4cd-de72fdc211af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-describedby</name>
+      <type>Main</type>
+      <value>cdk-describedby-message-ng-1-40</value>
+      <webElementGuid>34b019ea-be93-4357-b62a-e79a912ab335</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>cdk-describedby-host</name>
+      <type>Main</type>
+      <value>ng-1</value>
+      <webElementGuid>191c8b71-68e3-49d3-87d7-275ddf462767</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                  3mb-jpg-exampl.jpg
+                </value>
+      <webElementGuid>08f02296-f9c8-4aa2-8ceb-4ef76c038be7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-32e0430022483436109cf4423cac5cdf</value>
+      <webElementGuid>c2cd9988-91bf-4735-8f4e-49d5a532da10</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-describedby = 'cdk-describedby-message-ng-1-40']</value>
+      <webElementGuid>d97f9ca3-5ead-429e-8696-0ea9c4077ebe</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-describedby = 'cdk-describedby-message-ng-1-40']</value>
+      <webElementGuid>a2d9b576-fe24-4f78-b2e9-2d5cfa6a1822</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+                  3mb-jpg-exampl.jpg
+                ' or . = '
+                  3mb-jpg-exampl.jpg
+                ')]</value>
+      <webElementGuid>ecbed576-958b-4ba5-8445-320686a2736a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_login_valid_verified</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6c0763ca-a4f0-4972-b041-702e31d9e7db</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e6772f33-50fa-4d2d-a575-d4757cadacf7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>eab95a9b-ddea-447e-bb89-3d60b832d95a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'shikha.jain@firmsdata.com'</defaultValue>
+      <description></description>
+      <id>e6772f33-50fa-4d2d-a575-d4757cadacf7</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'Dev@1234'</defaultValue>
+      <description></description>
+      <id>eab95a9b-ddea-447e-bb89-3d60b832d95a</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

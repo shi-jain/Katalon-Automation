@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_workspace-logo</name>
+   <tag></tag>
+   <elementGuidId>c2941deb-357a-48b8-8964-0c472e26c014</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.workspace-card:nth-child(3) .workspace-logo</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-card ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-logo ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div:nth-child(3) > .card-body > .workspace-logo</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>93c1af4f-61d0-4a34-bc08-594bc216fb5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>workspace-logo</value>
+      <webElementGuid>f17c7a4f-234d-445b-bcb2-374fcd262804</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://dev.firmsdata.com/api/workspace/109/logo/1765780005.jpg</value>
+      <webElementGuid>497e5d8a-7dc7-4074-a58d-b713f5a52507</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e8022bedd65c6b5c29aabcb4ca63a999</value>
+      <webElementGuid>3bf5e23b-4a32-40b8-b126-eb89fc94aa30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-card ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-logo ')]</value>
+      <webElementGuid>ac7ff695-ea09-4700-9a1a-4118e5ad8466</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-card ') and (position() = 3)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-logo ')]</value>
+      <webElementGuid>863fd32d-4437-4d12-8df4-1d9b4b1d8bfd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://dev.firmsdata.com/api/workspace/109/logo/1765780005.jpg']</value>
+      <webElementGuid>cffbcd63-691e-4a81-8111-51e3ab2b9491</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

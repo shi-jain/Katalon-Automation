@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h2_Upload</name>
+   <tag></tag>
+   <elementGuidId>35893255-582d-43e6-86af-4b64b2a85b81</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.upload-action-wrapper .action-title</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upload-action-wrapper ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' action-title ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=heading[name=&quot;Upload&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h2</value>
+      <webElementGuid>07ed9a70-652f-45ec-8074-ef0ad24544f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>action-title</value>
+      <webElementGuid>cc86ba37-e8df-4852-bf37-84d8c5432dce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Upload</value>
+      <webElementGuid>240d7e11-c3bb-41bf-b734-eaf0b8d5517d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9125d139787162077db457abe5013ef1</value>
+      <webElementGuid>ff46b7f4-a59a-4b24-b7ec-c99e81978255</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upload-action-wrapper ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' action-title ')]</value>
+      <webElementGuid>d1587e31-bab1-4391-8fc9-b7e83b081633</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' upload-action-wrapper ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' action-title ')]</value>
+      <webElementGuid>510ad6d7-783d-4adc-bc86-517728bc06f3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h2[(text() = 'Upload' or . = 'Upload')]</value>
+      <webElementGuid>a1907fc8-3ba4-4c9f-b6f3-7a3d2344fdcc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

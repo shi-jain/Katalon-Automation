@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_workspace-logo</name>
+   <tag></tag>
+   <elementGuidId>529efff5-5e49-4382-9646-905b1f7fe7d3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.workspace-card:nth-child(4) [src=&quot;\.\/assets\/logo-symbol\.jpg&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-card ') and (position() = 4)]//*[@src = './assets/logo-symbol.jpg']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div:nth-child(4) > .card-body > .workspace-logo</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>92fa0822-1ded-4618-8515-7c62411f73b5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>workspace-logo</value>
+      <webElementGuid>d30bd2d7-fdfa-42b2-a39e-8d5291279909</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>./assets/logo-symbol.jpg</value>
+      <webElementGuid>68fe8506-bbd4-43ef-91e2-84d509da39c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-128f3399e234c09a6740c474224cbca7</value>
+      <webElementGuid>3a6f1329-ea77-405c-9c48-9e3544d3a103</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-card ') and (position() = 4)]//*[@src = './assets/logo-symbol.jpg']</value>
+      <webElementGuid>b7bbd2d3-e279-4511-b6d2-cc5479221c3b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' workspace-card ') and (position() = 4)]//*[@src = './assets/logo-symbol.jpg']</value>
+      <webElementGuid>516e7bc6-6dc4-40c9-a2e1-91a6996baf3c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = './assets/logo-symbol.jpg']</value>
+      <webElementGuid>b5cc0024-8144-4147-a06d-8f4cdbf411cd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
